@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { Analytics } from '@vercel/analytics/react';
 import "./App.css";
 
 export default function UAFMeritCalculator() {
@@ -229,6 +230,8 @@ export default function UAFMeritCalculator() {
       >
         💬 Contact AA Photocopy Shop
       </a>
+      <Analytics />
     </div>
+    
   );
 }
