@@ -36,3 +36,685 @@
     transform: rotate(360deg);
   }
 }
+/* App.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #dbeafe, #ede9fe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.calculator-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.heading {
+  font-size: 2rem;
+  color: #6b21a8;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.description {
+  text-align: center;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+.calculate-btn {
+  background: linear-gradient(to right, #8b5cf6, #6366f1);
+  color: white;
+  padding: 14px 24px;
+  border: none;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.calculate-btn:hover {
+  background: linear-gradient(to right, #7c3aed, #4f46e5);
+}
+
+.result-box {
+  margin-top: 24px;
+  font-size: 20px;
+  color: #6b21a8;
+  text-align: center;
+  font-weight: bold;
+}
+.toggle-btn {
+  background-color: #ddd;
+  border: none;
+  color: #333;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #ccc;
+}
+
+.custom-total {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.instruction-box {
+  background-color: #f1f5f9;
+  border-left: 4px solid #6366f1;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.instruction-box h3 {
+  margin-bottom: 10px;
+  color: #4f46e5;
+}
+
+.instruction-box ul {
+  padding-left: 20px;
+}
+
+.instruction-box li {
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.lang-toggle {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.lang-toggle button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #eee;
+  transition: background 0.3s;
+}
+
+.lang-toggle button.active,
+.lang-toggle button:hover {
+  background-color: #ddd;
+  font-weight: bold;
+}
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #f0f4c3);
+  color: #333;
+}
+
+.page-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+  min-height: 100vh;
+}
+
+.calculator-box {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #00695c;
+}
+
+.description {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.lang-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.lang-toggle button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e0f2f1;
+  color: #00695c;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lang-toggle .active {
+  background-color: #00695c;
+  color: white;
+}
+
+.instruction-box {
+  background: #f1f8e9;
+  border-left: 6px solid #9ccc65;
+  padding: 12px 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+}
+
+.instruction-box ul {
+  padding-left: 1.2rem;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin: 6px 0 6px;
+  font-weight: 600;
+  color: #37474f;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #c8e6c9;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #66bb6a;
+}
+
+.toggle-btn {
+  margin-bottom: 10px;
+  background-color: #fdd835;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.toggle-btn:hover {
+  background-color: #fbc02d;
+}
+
+.custom-total {
+  margin-bottom: 10px;
+}
+
+.calculate-btn {
+  display: block;
+  width: 100%;
+  background-color: #4caf50;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.calculate-btn:hover {
+  background-color: #388e3c;
+}
+
+.result-box {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1b5e20;
+}
+
+.result-box span {
+  color: #2e7d32;
+  font-size: 1.6rem;
+}
+/* General Page Styling */
+.page-container {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background: #f5f7fa;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+/* Calculator Box Styling */
+.calculator-box {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* Headings */
+.heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Language Toggle Buttons */
+.lang-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.lang-toggle button {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e1e1e1;
+  color: #333;
+  font-weight: 500;
+}
+
+.lang-toggle button.active {
+  background-color: #009879;
+  color: white;
+}
+
+/* Instructions */
+.instruction-box {
+  text-align: left;
+  margin-bottom: 25px;
+  background: #f0f8ff;
+  border-left: 4px solid #007f66;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Toggle Buttons */
+.toggle-btn {
+  font-size: 12px;
+  margin-bottom: 5px;
+  background: none;
+  border: none;
+  color: #007f66;
+  cursor: pointer;
+}
+
+/* Calculate Button */
+.calculate-btn {
+  background-color: #009879;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Result Box */
+.result-box {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #007f66;
+}
+
+/* WhatsApp Community Link */
+.whatsapp-community {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.whatsapp-community a {
+  color: #25d366;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.whatsapp-community a:hover {
+  text-decoration: underline;
+}
+
+/* Floating WhatsApp Button */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  z-index: 999;
+}
+
+/* AA Photocopy Shop Ad */
+.aa-shop {
+  margin-top: 35px;
+  padding: 12px;
+  background: #fef8e7;
+  border: 1px solid #ffc107;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+.aa-shop b {
+  color: #cc6600;
+}
+/* Main Page Container */
+.page-container {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background: #f0f2f5;
+  padding: 40px 20px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* Calculator Card */
+.calculator-box {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Heading */
+.heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Subheading */
+.description {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Language Switcher */
+.lang-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.lang-toggle button {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e1e1e1;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.lang-toggle button.active {
+  background-color: #009879;
+  color: white;
+}
+
+/* Instructions Box */
+.instruction-box {
+  text-align: left;
+  margin-bottom: 25px;
+  background: #f0f8ff;
+  border-left: 4px solid #007f66;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.instruction-box ul {
+  padding-left: 20px;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+  width: 100%;
+}
+
+.form-group label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Calculate Button */
+.calculate-btn {
+  background-color: #009879;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.calculate-btn:hover {
+  background-color: #007f66;
+}
+
+/* Result */
+.result-box {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #007f66;
+}
+
+/* AA Photocopy Shop Ad */
+.aa-promo {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 15px;
+  background: #fff3cd;
+  border: 1px solid #ffeeba;
+  padding: 15px 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  box-sizing: border-box;
+}
+
+.aa-promo h3 {
+  font-size: 18px;
+  color: #856404;
+  margin-bottom: 10px;
+}
+
+.aa-promo p {
+  margin: 4px 0;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+  z-index: 999;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .calculator-box, .aa-promo {
+    width: 100%;
+    margin: 0 10px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .calculate-btn {
+    width: 100%;
+  }
+
+  .whatsapp-float {
+    bottom: 15px;
+    right: 15px;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+  .input-row {
+    display: flex !important;
+    gap: 10px !important;
+    flex-wrap: wrap !important;
+  }
+  
+  .input-row input {
+    flex: 1 !important;
+    min-width: 120px !important;
+  }
+  
+}
